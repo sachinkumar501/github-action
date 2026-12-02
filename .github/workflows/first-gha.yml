@@ -11,4 +11,4 @@ jobs:
       - name: my-second-pro  ##
         run: echo "my-2-project"
       - name: my-third-pro  ##
-        run: echo "my-1-project"
+        run: echo "my-3-project"
