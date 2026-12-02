@@ -1,6 +1,6 @@
 name: first-gha  ##
 on:
-  push: 
+  workflow_dispatch: 
 jobs:
   first-pro:  ##
     runs-on: ubuntu-latest
