@@ -1,0 +1,36 @@
+name: CICD
+
+on:
+  workflow_dispatch: 
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: here is code
+        run: echo "here is my code"
+        
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: here is build
+        run: echo "here is build my code"
+        
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: here is test
+        run: echo "here is test my code"
+        
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: here is deploy
+        run: echo "here is deploy my code"
+
+
+
+
+
+      
+  
