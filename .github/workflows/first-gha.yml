@@ -1,6 +1,7 @@
-name: first-gha  ##
+name: my-gha-pro  ##
 on:
-  workflow_dispatch: 
+  workflow_dispatch:
+  push: 
 jobs:
   my-pro:  ##
     runs-on: ubuntu-latest
