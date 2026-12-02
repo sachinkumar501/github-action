@@ -1,0 +1,9 @@
+name: first-gha  ##
+on:
+  workflow_dispatch: 
+jobs:
+  first-pro:  ##
+    runs-on: ubuntu-latest
+    steps:
+      - name: my first-pro  ##
+        run: echo"my-project"
